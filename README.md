@@ -72,7 +72,7 @@ Ramp is a finance automation platform that combines corporate cards, expense man
 
 Everything profiled for Ramp is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/ramp/](https://apis.io/providers/ramp/)** — or go straight to one of the APIs or properties below.
 
-### APIs (11)
+### APIs (16)
 
 - [Ramp Accounts API](https://apis.io/apis/ramp/ramp-accounts-api/) — General ledger account resources used to map Ramp activity to accounting systems.
 - [Ramp Audit Logs API](https://apis.io/apis/ramp/ramp-audit-logs-api/) — Audit events recording activity within a Ramp organization.
@@ -85,6 +85,11 @@ Everything profiled for Ramp is published on APIs.io rather than in this reposit
 - [Ramp Transactions API](https://apis.io/apis/ramp/ramp-transactions-api/) — Card and bill transactions across the organization.
 - [Ramp Users API](https://apis.io/apis/ramp/ramp-users-api/) — User accounts within a Ramp organization.
 - [Ramp Vendors API](https://apis.io/apis/ramp/ramp-vendors-api/) — Vendor records used by accounting integrations and bill pay workflows.
+- [Ramp Health API](https://apis.io/apis/ramp/ramp-health-api/) — The Health API from Ramp, for health.
+- [Ramp Legacy API](https://apis.io/apis/ramp/ramp-legacy-api/) — The legacy API from Ramp, for legacy.
+- [Ramp OAuth API](https://apis.io/apis/ramp/ramp-oauth-api/) — The Oauth API from Ramp, for oauth.
+- [Ramp Ramp Data API](https://apis.io/apis/ramp/ramp-ramp-data-api/) — The ramp_data API from Ramp, for ramp_data.
+- [Ramp Register API](https://apis.io/apis/ramp/ramp-register-api/) — The Register API from Ramp, for register.
 
 ### Published properties
 
@@ -124,12 +129,6 @@ Event-driven and webhook contracts.
 Individual events and webhooks the provider emits.
 
 - [ramp/webhook](https://apis.io/channels/ramp/ramp-webhook/)
-
-#### GraphQL (1)
-
-GraphQL schemas.
-
-- [Moved to /providers/ramp/](https://apis.io/graphqls/ramp/ramp-graphql/)
 
 #### MCP servers (1)
 
@@ -197,6 +196,22 @@ Postman and Open Collection request collections.
 - [Ramp Developer Accounts Vendors API](https://apis.io/collections/ramp/open-ramp-vendors-api/)
 - [Ramp Developer API](https://apis.io/collections/ramp/postman-ramp-developer-api/)
 
+#### Overlays (11)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [Ramp Accounts Api Phrasing Overlay](https://apis.io/overlays/ramp/ramp-accounts-api-phrasing-overlay/)
+- [Ramp Audit Logs Api Phrasing Overlay](https://apis.io/overlays/ramp/ramp-audit-logs-api-phrasing-overlay/)
+- [Ramp Bills Api Phrasing Overlay](https://apis.io/overlays/ramp/ramp-bills-api-phrasing-overlay/)
+- [Ramp Cards Api Phrasing Overlay](https://apis.io/overlays/ramp/ramp-cards-api-phrasing-overlay/)
+- [Ramp Departments Api Phrasing Overlay](https://apis.io/overlays/ramp/ramp-departments-api-phrasing-overlay/)
+- [Ramp Locations Api Phrasing Overlay](https://apis.io/overlays/ramp/ramp-locations-api-phrasing-overlay/)
+- [Ramp Reimbursements Api Phrasing Overlay](https://apis.io/overlays/ramp/ramp-reimbursements-api-phrasing-overlay/)
+- [Ramp Statements Api Phrasing Overlay](https://apis.io/overlays/ramp/ramp-statements-api-phrasing-overlay/)
+- [Ramp Transactions Api Phrasing Overlay](https://apis.io/overlays/ramp/ramp-transactions-api-phrasing-overlay/)
+- [Ramp Users Api Phrasing Overlay](https://apis.io/overlays/ramp/ramp-users-api-phrasing-overlay/)
+- [Ramp Vendors Api Phrasing Overlay](https://apis.io/overlays/ramp/ramp-vendors-api-phrasing-overlay/)
+
 #### Governance rules (3)
 
 Spectral rulesets for the provider's contracts.
@@ -220,11 +235,12 @@ The permissions the API asks for.
 
 - [Ramp Scopes](https://apis.io/scopes/ramp/ramp-scopes/)
 
-#### Plans and pricing (1)
+#### Plans and pricing (2)
 
 Published plans, tiers and prices.
 
 - [Ramp Plans Pricing](https://apis.io/plans/ramp/ramp-plans-pricing/)
+- [Ramp Price Estimates](https://apis.io/plans/ramp/ramp-price-estimates/)
 
 #### Rate limits (1)
 
@@ -244,9 +260,12 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://ramp.com/)
 - [Documentation](https://docs.ramp.com/)
+- [Getting started](https://support.ramp.com/getting-started-as-an-admin)
 - [Pricing](https://ramp.com/pricing)
 - [Support](https://support.ramp.com/)
 - [Blog](https://ramp.com/blog)
+- [Security](https://ramp.com/security)
+- [Compliance](https://trust.ramp.com/)
 - [Terms of service](https://ramp.com/legal/platform-agreement)
 - [Privacy policy](https://ramp.com/legal/privacy-policy)
 - [GitHub](https://github.com/ramp-public)
@@ -254,18 +273,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 47.5** — developing · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 53.7** — developing · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 75.0 |
-| Contract quality | 67.8 |
+| Contract quality | 69.6 |
 | Contract governance | 27.3 |
-| Operational transparency | 28.9 |
+| Operational transparency | 28.6 |
 | Developer ergonomics | 3.6 |
-| Access clarity | 60.5 |
+| Access clarity | 89.4 |
 
-**Agent readiness 40.7** — agent-ready (gated down from agent-native)
+**Agent readiness 39.8** — agent-ready (gated down from agent-native)
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -278,7 +297,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Error Semantics | — |
 | OpenAPI Examples | documented (partial credit) |
 | Rate Limit Signal | derived (partial credit) |
-| Event Surface Described | derived (partial credit) |
+| Event Surface Described | verified |
 | Agent Skills | — |
 | Well Known Catalog | — |
 | Consent Identity | — |
@@ -290,6 +309,11 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | — |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 41.1** — Payments
 
