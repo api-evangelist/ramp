@@ -118,11 +118,12 @@ Multi-step workflows that chain operations into a business task.
 - [Ramp Statement Close Detail](https://apis.io/arazzos/ramp/ramp-statement-close-detail-workflow/)
 - [Ramp Trace Transaction To Account Detail](https://apis.io/arazzos/ramp/ramp-trace-transaction-to-account-detail-workflow/)
 
-#### AsyncAPI (1)
+#### AsyncAPI (2)
 
 Event-driven and webhook contracts.
 
 - [Ramp Developer API Webhooks](https://apis.io/asyncapis/ramp/ramp-developer-api-webhooks-asyncapi/)
+- [Ramp Webhooks](https://apis.io/asyncapis/ramp/ramp-webhooks/)
 
 #### Event channels (1)
 
@@ -142,11 +143,23 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Ramp Agentic Access](https://apis.io/agentic-access/ramp/ramp-agentic-access/)
 
-#### JSON Schema (3)
+#### JSON Schema (15)
 
 The data models the API reads and writes.
 
+- [AiIndexMetricRequest](https://apis.io/schemas/ramp/ramp-ai-index-metric-request/)
+- [AiIndexRequest](https://apis.io/schemas/ramp/ramp-ai-index-request/)
+- [ApplyBlankCanvasWorkflowEditsRequestBody](https://apis.io/schemas/ramp/ramp-apply-blank-canvas-workflow-edits-request-body/)
+- [Body_ramp_audit_logs_list](https://apis.io/schemas/ramp/ramp-body-ramp-audit-logs-list/)
 - [Ramp Card](https://apis.io/schemas/ramp/ramp-card/)
+- [CompareVendorsRequest](https://apis.io/schemas/ramp/ramp-compare-vendors-request/)
+- [DraftProcurementRequestRequestBody](https://apis.io/schemas/ramp/ramp-draft-procurement-request-request-body/)
+- [GetCategorySummaryRequest](https://apis.io/schemas/ramp/ramp-get-category-summary-request/)
+- [GetCategoryVendorsRequest](https://apis.io/schemas/ramp/ramp-get-category-vendors-request/)
+- [GetVendorProfileRequest](https://apis.io/schemas/ramp/ramp-get-vendor-profile-request/)
+- [QueryReportingDatasetRequestBody](https://apis.io/schemas/ramp/ramp-query-reporting-dataset-request-body/)
+- [ReportingCreateReportMCPRequest](https://apis.io/schemas/ramp/ramp-reporting-create-report-mcprequest/)
+- [SearchFlightsRequestBody](https://apis.io/schemas/ramp/ramp-search-flights-request-body/)
 - [Ramp Transaction](https://apis.io/schemas/ramp/ramp-transaction/)
 - [Ramp User](https://apis.io/schemas/ramp/ramp-user/)
 
